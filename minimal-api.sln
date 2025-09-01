@@ -1,24 +1,28 @@
+﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.5.2.0
+VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "miminal-api", "miminal-api.csproj", "{56229A69-2304-B6A4-8899-D751540EB7D8}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "minimal-api", "Api\minimal-api.csproj", "{CBB66C4C-2FDB-42FD-8603-C40C1922EF00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "test", "Test\test.csproj", "{8E5CE609-B53D-4650-A497-CEB674FECD19}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
-	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{56229A69-2304-B6A4-8899-D751540EB7D8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{56229A69-2304-B6A4-8899-D751540EB7D8}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{56229A69-2304-B6A4-8899-D751540EB7D8}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{56229A69-2304-B6A4-8899-D751540EB7D8}.Release|Any CPU.Build.0 = Release|Any CPU
-	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
-	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {9D99919A-FFAF-4FDA-89A4-9F5CDBD8E37E}
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CBB66C4C-2FDB-42FD-8603-C40C1922EF00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBB66C4C-2FDB-42FD-8603-C40C1922EF00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBB66C4C-2FDB-42FD-8603-C40C1922EF00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBB66C4C-2FDB-42FD-8603-C40C1922EF00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8E5CE609-B53D-4650-A497-CEB674FECD19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8E5CE609-B53D-4650-A497-CEB674FECD19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8E5CE609-B53D-4650-A497-CEB674FECD19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8E5CE609-B53D-4650-A497-CEB674FECD19}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
